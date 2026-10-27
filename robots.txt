@@ -13,4 +13,4 @@ Allow: /
 User-agent: YandexBot
 Allow: /
 
-Sitemap: https://kirilldrovapilil.ru/sitemap.xml
+Sitemap: https://noooo.agency/sitemap.xml
