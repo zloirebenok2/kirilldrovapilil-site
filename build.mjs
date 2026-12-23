@@ -168,4 +168,9 @@ ${path.map((p) => `  <url><loc>${site + p}</loc><lastmod>${today}</lastmod>${lan
 writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${site}/sitemap.xml\n`);
 writeFileSync('site.webmanifest', JSON.stringify({ name: 'Кирилл Никитин', short_name: 'Кирилл', start_url: '/', display: 'browser', background_color: '#130A08', theme_color: '#130A08', icons: [{ src: 'assets/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: 'assets/icon-512.png', sizes: '512x512', type: 'image/png' }] }, null, 1));
 writeFileSync('llms.txt', `# Кирилл Никитин (Кира)\n\n> ${t.description[0]}\n\n## Опыт\n${jobs.map((j) => `- ${j.c[0]} (${j.y[0]}), ${j.r[0]}: ${j.p[0]}`).join('\n')}\n\n## Кейсы\n${cases.map((c) => `- ${c.href ? `[${c.h[0]}](${c.href})` : c.h[0]}: ${c.p[0]}`).join('\n')}\n\n## Контакты\n- Telegram: https://t.me/zloirebenok\n- Email: zloirebenok@gmail.com\n- Телефон: +7 909 952-86-22\n- LinkedIn: https://www.linkedin.com/in/kirillnikitin/\n`);
+// старые адреса: GitHub Pages не умеет переадресацию, поэтому страницы-указатели
+for (const old of ['es', 'zh']) { mkdirSync(old, { recursive: true }); writeFileSync(old + '/index.html', `<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>${t.title[1]}</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=/en/"><link rel="canonical" href="${site}/en/"></head>
+<body><a href="/en/">English version</a></body></html>
+`); }
 console.log('ok', ver);
