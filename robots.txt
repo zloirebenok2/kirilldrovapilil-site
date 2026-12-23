@@ -1,16 +1,4 @@
 User-agent: *
 Allow: /
 
-User-agent: GPTBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: YandexBot
-Allow: /
-
-Sitemap: https://noooo.agency/sitemap.xml
+Sitemap: https://kirilldrovapilil.ru/sitemap.xml

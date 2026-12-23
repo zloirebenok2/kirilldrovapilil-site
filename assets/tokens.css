@@ -1,0 +1,22 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-sm: 1rem; --text-md: 1.125rem; --text-lead: clamp(1.1875rem, 0.45vw + 1.05rem, 1.5rem);
+  --text-statement: clamp(1.5rem, 2.5vw + 0.55rem, 3rem); --text-title: clamp(1.75rem, 2.5vw + 0.9rem, 3.75rem); --text-item: clamp(1.5rem, 1.1vw + 1rem, 2.25rem);
+  --text-section: clamp(3.25rem, 8vw + 0.75rem, 9rem); --text-half: clamp(2.25rem, 4.2vw + 0.75rem, 5.25rem);
+  --leading-display: 0.98; --leading-title: 1.04;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-short: 220ms; --dur-long: 480ms;
+  --container: 1440px; --gutter: 40px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 152px; --section-gap-l: 184px;
+  --z-back: 1; --z-mid: 2; --z-front: 3; --z-nav: 300;
+  --color-red: oklch(57.5% 0.223 29); --color-red-ink: oklch(99% 0.004 29);
+  --color-milk: oklch(97.8% 0.004 250); --color-milk-2: oklch(93.5% 0.007 250);
+  --color-night: oklch(15% 0.014 29); --color-night-2: oklch(23% 0.016 29);
+  --color-grey: oklch(47% 0.016 29); --color-grey-night: oklch(77% 0.01 29);
+  --color-ember: oklch(25% 0.06 27); --color-dusk: oklch(19.5% 0.034 24);
+  --color-ice: oklch(88% 0.07 232); --color-cream: oklch(90% 0.062 62);
+  --color-paper: var(--color-milk); --color-ink: var(--color-night); --color-muted: var(--color-grey); --color-accent: var(--color-red); --color-accent-ink: var(--color-red-ink); --color-focus: var(--color-night);
+  --font-display: "Unbounded", "Unbounded Udmurt", "Arial Black", sans-serif; --font-body: "Finlandica", "Helvetica Neue", Arial, sans-serif;
+  --cut: clamp(26px, 5vw, 88px);
+}
+@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 88px; --section-gap: 104px; --section-gap-l: 128px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 72px; --section-gap: 80px; --section-gap-l: 96px; --gap-columns: 16px; } }

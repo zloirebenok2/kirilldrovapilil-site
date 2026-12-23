@@ -1,0 +1,29 @@
+@font-face { font-family: "Unbounded"; font-weight: 200 900; font-display: swap; src: url("fonts/unbounded-latin-wght-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+2000-206F, U+2122; }
+@font-face { font-family: "Unbounded"; font-weight: 200 900; font-display: swap; src: url("fonts/unbounded-cyrillic-wght-normal.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+2116; }
+@font-face { font-family: "Unbounded Udmurt"; font-weight: 600; font-display: swap; src: url("fonts/unbounded-udmurt-600-normal.woff2") format("woff2"); unicode-range: U+04DC-04DF, U+04E4-04E7, U+04F4-04F5; }
+@font-face { font-family: "Unbounded Udmurt"; font-weight: 700; font-display: swap; src: url("fonts/unbounded-udmurt-700-normal.woff2") format("woff2"); unicode-range: U+04DC-04DF, U+04E4-04E7, U+04F4-04F5; }
+@font-face { font-family: "Unbounded Udmurt"; font-weight: 800; font-display: swap; src: url("fonts/unbounded-udmurt-800-normal.woff2") format("woff2"); unicode-range: U+04DC-04DF, U+04E4-04E7, U+04F4-04F5; }
+@font-face { font-family: "Finlandica"; font-weight: 400; font-display: swap; src: url("fonts/finlandica-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+2000-206F, U+2122; }
+@font-face { font-family: "Finlandica"; font-weight: 400; font-display: swap; src: url("fonts/finlandica-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-02BA, U+20A0-20C0; }
+@font-face { font-family: "Finlandica"; font-weight: 400; font-display: swap; src: url("fonts/finlandica-cyrillic-400-normal.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+2116; }
+@font-face { font-family: "Finlandica"; font-weight: 400; font-display: swap; src: url("fonts/finlandica-cyrillic-ext-400-normal.woff2") format("woff2"); unicode-range: U+0460-048F, U+0492-052F; }
+@font-face { font-family: "Finlandica"; font-weight: 600; font-display: swap; src: url("fonts/finlandica-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+2000-206F, U+2122; }
+@font-face { font-family: "Finlandica"; font-weight: 600; font-display: swap; src: url("fonts/finlandica-latin-ext-600-normal.woff2") format("woff2"); unicode-range: U+0100-02BA, U+20A0-20C0; }
+@font-face { font-family: "Finlandica"; font-weight: 600; font-display: swap; src: url("fonts/finlandica-cyrillic-600-normal.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+2116; }
+@font-face { font-family: "Finlandica"; font-weight: 600; font-display: swap; src: url("fonts/finlandica-cyrillic-ext-600-normal.woff2") format("woff2"); unicode-range: U+0460-048F, U+0492-052F; }
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-red) var(--color-night); scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--color-night); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.5; -webkit-font-smoothing: antialiased; caret-color: var(--color-accent); }
+::selection { background: var(--color-ice); color: var(--color-night); }
+:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: 700; font-synthesis: none; letter-spacing: -0.035em; word-spacing: 0; line-height: var(--leading-display); overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+p { margin: 0; text-wrap: pretty; }
+img, video { max-width: 100%; height: auto; display: block; }
+svg { display: block; }
+[hidden] { display: none !important; }
+button { font: inherit; color: inherit; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
