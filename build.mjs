@@ -8,7 +8,7 @@ const e = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&
 // неразрывные пробелы после коротких слов, чтобы строки не обрывались на предлогах
 const nb = (s) => e(s).replace(/(^|[\s(«])([A-Za-zА-Яа-яЁёӝӟӥӧӵ&]{1,2}) (?=\S)/g, '$1$2\u00a0').replace(/ (?=\{)/g, '\u00a0').replace(/(?<![\p{L}/])(?:VR|PR|AI|3D|арт|кросс|веб|онлайн|офлайн|P&amp;L)-[\p{L}]+/giu, '<span class="nw">$&</span>').replace(/(\d) (?=(млн|миллион|ар|тендер|поллы|манет))/g, '$1\u00a0');
 const metrika = readFileSync('src/metrika.html', 'utf8').trim(), metrikaImg = readFileSync('src/metrika-noscript.html', 'utf8').trim();
-const mark = readFileSync('assets/mark.svg', 'utf8').trim().replace('<svg ', '<svg aria-hidden="true" ');
+const mark = readFileSync('assets/mark.svg', 'utf8').trim().replace('<svg ', '<svg width="56" height="56" aria-hidden="true" ');
 const mix = '<svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.500 4H12v6.500"/></svg>';
 const ver = Math.round(Math.max(...['style.css', 'main.js', 'show.js', 'tokens.css', 'base.css'].map((f) => statSync('assets/' + f).mtimeMs)) / 1000).toString(36);
 
