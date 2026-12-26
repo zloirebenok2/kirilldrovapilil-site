@@ -28,7 +28,7 @@ export const t = {
     'Али Nativno Lab-ын. Агентстволэсь продуктъёссэ паськытатӥсько но командалэн ужаз нейросетьёсты пыртӥсько. Тодӥсько, кызьы проектъёсын кивалтоно, ку ресурсъёс ӧжыт, дыр сюбег, нош бюрократия котьмае быгатэ.'],
   about3: ['Немного гедонист, немного аскет, владелец кошки Моррис.', 'Part hedonist, part ascetic, owner of a cat named Morris.', 'Ӧжытак гедонист, ӧжытак аскет, Моррис нимо коӵышлэн кузёез.'],
   big: ['450 млн', '450M', '450 млн'],
-  bigCap: ['охват инфоповода про VR-очки для коров', 'reach of the VR-headsets-for-cows story', 'скалъёслы VR-очкиос сярысь иворлэн охватэз'],
+  bigCap: ['охват инфоповода про VR-очки для коров', 'reach of the story about cows in VR headsets', 'скалъёслы VR-очкиос сярысь иворлэн охватэз'],
   cowAlt: ['Корова в VR-очках', 'A cow wearing a VR headset', 'VR-очкиен скал'],
   casesH: ['Кейсы', 'Work', 'Ужъёс'],
   casesIntro: [
@@ -48,7 +48,7 @@ const CNN = 'https://edition.cnn.com/2019/11/27/us/virtual-reality-russian-dairy
 export const cnn = CNN;
 export const figures = [
   { n: ['+47%', '+47%', '+47%'], c: ['рост знания VK Клипов после интеграций с блогерами и кросс-медийных спецпроектов', 'growth in VK Clips brand awareness after creator integrations and cross-media special projects', 'VK Клипъёсты тодон будӥз блогеръёсын интеграциос но кросс-медиа спецпроектъёс бере'] },
-  { n: ['+24%', '+24%', '+24%'], c: ['к среднемесячным установкам приложения 2ГИС после двух федеральных кампаний', 'to average monthly 2GIS app installs after two national campaigns', '2ГИС приложениез толэзьлы быдэ пуктон будӥз кык федерал кампания бере'] },
+  { n: ['+24%', '+24%', '+24%'], c: ['к среднемесячным установкам приложения 2ГИС после двух федеральных кампаний', 'growth in average monthly 2GIS app installs after two national campaigns', '2ГИС приложениез толэзьлы быдэ пуктон будӥз кык федерал кампания бере'] },
   { n: ['×2,5', '×2.5', '×2,5'], c: ['рост оборота Boxglass Lab за время работы COO', 'growth in Boxglass Lab revenue during my time as COO', 'Boxglass Lab-лэн оборотэз будӥз мон COO луыса ужакум'] },
 ];
 export const cases = [
@@ -70,7 +70,7 @@ export const cases = [
   { id: 'polylog', img: 'case-polylog', href: 'https://polylog.ru/', client: ['Полилог', 'Polylog', 'Полилог'], kind: ['Брендинг, веб', 'Branding, web', 'Брендинг, веб'], h: ['Ребрендинг Полилога', 'Polylog rebrand', 'Полилоглэн ребрендингез'],
     p: ['Свежий взгляд на одно из старейших PR-агентств России: айдентика и сайт.', 'A fresh look for one of Russia’s oldest PR agencies: identity and website.', 'Россиысь тужгес вашкала PR-агентствоос пӧлысь огезлы выль тус: айдентика но сайт.'] },
   { id: 'bus', img: 'case-bus', client: ['Отелло × МТМ', 'Otello × MTM', 'Отелло × МТМ'], kind: ['Ивент', 'Event', 'Ивент'], h: ['Пати-бас Отелло', 'Otello party bus', 'Отелло пати-бас'],
-    p: ['Визуализация офлайн-активности для сервиса бронирования Отелло. Сделали вместе с МТМ.', 'Visuals for an offline activation for the Otello booking service, made together with MTM.', 'Отелло бронь сервислы офлайн-ужрадлэн визуализациез. МТМ-эн ӵош лэсьтӥм.'] },
+    p: ['Визуализация офлайн-активности для сервиса бронирования Отелло. Сделали вместе с МТМ.', 'Visuals for an offline activation by the Otello booking service, made in collaboration with MTM.', 'Отелло бронь сервислы офлайн-ужрадлэн визуализациез. МТМ-эн ӵош лэсьтӥм.'] },
   { id: 'loyalty', img: 'case-loyalty', video: 'loyalty', client: ['Отелло', 'Otello', 'Отелло'], kind: ['3D, продукт', '3D, product', '3D, продукт'], h: ['Программа лояльности Отелло', 'Otello loyalty program', 'Отеллолэн лояльность программаез'],
     p: ['3D-элементы для программы лояльности внутри приложения.', '3D elements for the in-app loyalty program.', 'Приложение пушкын лояльность программалы 3D-элементъёс.'] },
   { id: 'marks', img: 'case-marks', href: 'https://marksdigital.ru/', client: ['MARKS DIGITAL', 'MARKS DIGITAL', 'MARKS DIGITAL'], kind: ['Веб, EdTech', 'Web, EdTech', 'Веб, EdTech'], h: ['Сайт MARKS DIGITAL', 'MARKS DIGITAL website', 'MARKS DIGITAL сайт'],
@@ -79,10 +79,10 @@ export const cases = [
     p: ['Бэкграунд дизайнера не даёт покоя: делаю логотипы и не только для стартапов и бизнеса.', 'My design background won’t let go: I make logos and more for startups and businesses.', 'Дизайнер улэме буйгатскыны уг сёты: стартапъёслы но бизнеслы логотипъёс но мукетсэ лэсьтӥсько.'] },
 ];
 export const bring = [
-  { o: 'cow-head', w: 576, hgt: 419, h: ['Нестандартные задачи', 'Unusual challenges', 'Нестандарт ужпумъёс'], p: ['Умею навести «суету» там, где нужен результат, и приземлить самые безумные идеи. Инфоповод могу сделать буквально из ничего.', 'I know how to stir things up when results are needed and bring the wildest ideas down to earth. I can make news out of practically nothing.', 'Быгатӥсько «куара» поттыны отын, кытын результат кулэ, но тужгес визьтэм малпанъёсты но улонэ пыӵатыны. Иворез номырлэсь но лэсьтыны быгато.'] },
+  { o: 'cow-head', w: 576, hgt: 419, h: ['Нестандартные задачи', 'Unusual challenges', 'Нестандарт ужпумъёс'], p: ['Умею навести «суету» там, где нужен результат, и приземлить самые безумные идеи. Инфоповод могу сделать буквально из ничего.', 'I know how to stir things up when results are needed and turn the wildest ideas into reality. I can make news out of practically nothing.', 'Быгатӥсько «куара» поттыны отын, кытын результат кулэ, но тужгес визьтэм малпанъёсты но улонэ пыӵатыны. Иворез номырлэсь но лэсьтыны быгато.'] },
   { o: 'mask', w: 357, hgt: 470, h: ['Hands-on', 'Hands-on', 'Аслам киосыным'], p: ['Если нужно, сам соберу текст, дизайн, видео или (вайб)код. Работаю в Figma и Adobe, разбираюсь в AR/VR.', 'When needed, I’ll put together the copy, design, video or (vibe) code myself. I work in Figma and Adobe and know my way around AR/VR.', 'Кулэ ке, ачим текст, дизайн, видео яке (вайб)код люкало. Figma-ен но Adobe-ен ужасько, AR/VR-ез валасько.'] },
   { o: 'bus', w: 780, hgt: 507, h: ['Команда и ИИ', 'Team and AI', 'Команда но ИИ'], p: ['Собираю сильные команды и встраиваю нейросети в процессы. Для меня это стандартный рабочий инструмент, #база.', 'I build strong teams and bring AI into the workflow. For me it’s a standard working tool, #basics.', 'Кужмо командаос люкасько но нейросетьёсты уже пыртӥсько. Мыным со огшоры ужан тӥрлык, #база.'] },
-  { o: 'keys', w: 424, hgt: 479, h: ['Бюджеты и тендеры', 'Budgets and tenders', 'Бюджетъёс но тендеръёс'], p: ['Вёл бюджеты от 40 млн ₽ и держу P&L проекта под контролем. В VK (своём юните) за полгода выстроил систему закупок и провёл около 18 тендеров, значительно расширил базу подрядчиков.', 'I’ve managed budgets from ₽40M and keep project P&L under control. At VK (within my unit) I set up a procurement system in six months, ran about 18 tenders and significantly expanded the contractor pool.', '40 млн манетысен бюджетъёсын кивалтӥ но проектлэсь P&L-зэ эскерыса возисько. VK-ын (аслам юнитам) ӝыны ар куспын закупкаослэсь системазэс лэсьтӥ, 18 пала тендер ортчытӥ но подрядчикъёслэсь базазэс туж паськытатӥ.'] },
+  { o: 'keys', w: 424, hgt: 479, h: ['Бюджеты и тендеры', 'Budgets and tenders', 'Бюджетъёс но тендеръёс'], p: ['Вёл бюджеты от 40 млн ₽ и держал P&L проекта под контролем. В VK (своём юните) за полгода выстроил систему закупок и провёл около 18 тендеров, значительно расширил базу подрядчиков.', 'I’ve managed budgets from ₽40M and kept project P&L under control. At VK (within my unit) I set up a procurement system in six months, ran about 18 tenders and significantly expanded the contractor pool.', '40 млн манетысен бюджетъёсын кивалтӥ но проектлэсь P&L-зэ эскерыса вози. VK-ын (аслам юнитам) ӝыны ар куспын закупкаослэсь системазэс лэсьтӥ, 18 пала тендер ортчытӥ но подрядчикъёслэсь базазэс туж паськытатӥ.'] },
 ];
 const ag = ['агентство', 'agency', 'агентство'], br = ['бренд', 'brand', 'бренд'];
 export const jobs = [

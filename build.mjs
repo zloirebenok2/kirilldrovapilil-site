@@ -14,8 +14,9 @@ const ver = Math.round(Math.max(...['style.css', 'main.js', 'show.js', 'tokens.c
 
 for (let l = 0; l < 3; l++) {
   const T = (k) => t[k][l], up = l ? '../' : '', A = up + 'assets/', I = (n) => `${A}img/${n}.webp`, ext = 'target="_blank" rel="noopener"';
-  const chip = (n, w, h) => `<img class="chip" src="${I(n)}" alt="" width="${w}" height="${h}" loading="lazy">`;
-  const about = nb(T('about')).replace('{clips}', chip('case-subsensus', 800, 450)).replace('{fencer}', chip('case-fencer', 1200, 801)).replace('{coffee}', chip('sticker-jar', 340, 450)).replace('{cow}', chip('case-cows', 1200, 801)).replace('{cnn}', `<a class="ring" href="${cnn}" ${ext}>CNN<svg viewBox="0 0 120 70" preserveAspectRatio="none" aria-hidden="true"><path pathLength="100" d="M94 13C73 3 33 2 14 17 1 28 6 51 31 60c28 9 69 5 81-14 9-16-5-32-31-38-9-2-22-3-31-1"/></svg></a>`);
+  const chip = (n, w, h, flip = '') => `<img class="chip${flip}" src="${I(n)}" alt="" width="${w}" height="${h}" loading="lazy">`;
+  // слово, картинка и знак после неё держатся вместе: запятая не уезжает на новую строку
+  const about = nb(T('about')).replace(/(?:<span class="nw">[^<]*<\/span>\u00a0|[^\s{}<>]+\u00a0)?\{\w+\}[.,]?/g, '<span class="nw">$&</span>').replace('{clips}', chip('case-subsensus', 800, 450)).replace('{fencer}', chip('case-fencer', 1200, 801, ' flip')).replace('{coffee}', chip('sticker-jar', 340, 450)).replace('{cow}', chip('case-cows', 1200, 801, ' flip')).replace('{cnn}', `<a class="ring" href="${cnn}" ${ext}>CNN<svg viewBox="0 0 120 70" preserveAspectRatio="none" aria-hidden="true"><path pathLength="100" d="M94 13C73 3 33 2 14 17 1 28 6 51 31 60c28 9 69 5 81-14 9-16-5-32-31-38-9-2-22-3-31-1"/></svg></a>`);
   const media = (c, eager) => c.video
     ? `<div class="media"><video data-auto muted loop playsinline preload="none" poster="${I(c.img)}" src="${A}video/${c.video}.mp4" width="800" height="450" aria-label="${e(c.h[l])}"></video><button class="pause" type="button" data-pause="${e(T('pause'))}" data-play="${e(T('play'))}" aria-label="${e(T('play'))}"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="pp" d="M4 3h3v10H4zM9 3h3v10H9z"/><path class="pl2" d="M5 3l8 5-8 5z"/></svg></button></div>`
     : `<div class="media"><img src="${I(c.img)}" alt="${e(c.h[l])}" width="1200" height="801" loading="lazy"></div>`;
